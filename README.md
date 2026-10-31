@@ -1,3 +1,5 @@
+![GitHub profile](https://img.shields.io/badge/GitHub-20Vishnu07-181717?logo=github&logoColor=white)
+
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="light.svg">
   <img alt="Vishnu D" src="light.svg">
