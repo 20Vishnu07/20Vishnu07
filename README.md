@@ -11,6 +11,10 @@ Software developer focused on building practical products with clean interfaces,
 
 This profile repository powers the public GitHub profile. Explore the pinned repositories to see work across full-stack applications, machine learning, developer tools, and problem solving.
 
+## Current focus
+
+**Multi-Agentic RAG-Based System for Automobile Maintenance**
+
 ## What I build
 
 - Full-stack web applications with React, TypeScript, Python, and Node.js
